@@ -1,7 +1,7 @@
 "use client";
 import { BiSolidMap } from "react-icons/bi";
 import { AiOutlineMail } from "react-icons/ai";
-import { IoMdCall } from "react-icons/Io";
+import { IoMdCall } from "react-icons/io";
 
 export default function Footer() {
   return (
