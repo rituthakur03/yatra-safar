@@ -1,6 +1,6 @@
 import React from 'react'
- import { Deals } from '@/data/data'
- import DealCard from '@/components/DealCard'
+//  import { Deals } from '@/data/data'
+//  import DealCard from '@/components/DealCard'
 
 
 const page = () => {
@@ -12,11 +12,11 @@ const page = () => {
           </h5>
         <div className="flex flex-wrap gap-2">
 
-    {
+    {/* {
         Deals.map((item)=>{
             return <DealCard key={item.id} item = {item}/>
         })
-    }
+    } */}
         </div>
     </div>
     </>

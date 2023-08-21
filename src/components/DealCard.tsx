@@ -1,17 +1,17 @@
-import React from 'react' 
-import Image from 'next/image'
-import Link from 'next/link' 
- import {  AiOutlineArrowRight } from 'react-icons/ai'
-import { BsArrowLeftRight } from 'react-icons/bs'
-import {LiaRupeeSignSolid} from 'react-icons/lia' ; 
+// import React from 'react' 
+// import Image from 'next/image'
+// import Link from 'next/link' 
+//  import {  AiOutlineArrowRight } from 'react-icons/ai'
+// import { BsArrowLeftRight } from 'react-icons/bs'
+// import {LiaRupeeSignSolid} from 'react-icons/lia' ; 
 
 
-const DealCard = ({item: {price , img , currentLocation , destination , date }}) => {
+const DealCard = () => {
   
   
   return ( 
    <>
-    <div className="flex flex-col md:flex-row items-center p-2 md:p-5 gap-2  bg-white border border-gray-200 rounded-lg shadow   hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
+    {/* <div className="flex flex-col md:flex-row items-center p-2 md:p-5 gap-2  bg-white border border-gray-200 rounded-lg shadow   hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
         <div>
      <Image
           className="object-cover w-full rounded-t-lg h-1/2 md:h-auto  md:rounded-sm md:rounded-l-lg "
@@ -37,7 +37,7 @@ const DealCard = ({item: {price , img , currentLocation , destination , date }})
                </Link>
         </div>
      </div>
-    </div>
+    </div> */}
 
     
   
