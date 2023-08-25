@@ -5,9 +5,8 @@ import Image from "next/image";
 export default function About() {
   return (
     <>
-      <a
-        href="#"
-        className="flex flex-col  items-center bg-slate-200  border border-gray-200 rounded-lg shadow md:flex-row  hover:bg-gray-300 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700 p-2"
+      <div
+        className="flex flex-col  items-center bg-color-p  border border-gray-200  shadow md:flex-row   p-2"
       >
         <Image
           className="object-cover w-full rounded-t-lg h-1/2 md:h-auto  md:rounded-sm md:rounded-l-lg "
@@ -35,7 +34,7 @@ export default function About() {
             Read More{" "}
           </button>
         </div>
-      </a>
+      </div>
     </>
   );
 }

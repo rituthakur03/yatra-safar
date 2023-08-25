@@ -6,7 +6,7 @@ import { IoMdCall } from "react-icons/io";
 export default function Footer() {
   return (
     <>
-      <footer className=" dark:bg-gray-900" style={{backgroundColor: "#e5eb85" }}>
+      <footer className="bg-color-p" >
         <div className="mx-auto w-full max-w-screen-xl">
           <div className="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
             <div>
@@ -14,16 +14,6 @@ export default function Footer() {
                 QUICK LINKS
               </h2>
               <ul className="text-slate-800 dark:text-gray-400 font-medium">
-                <li className="mb-4">
-                  <a href="#" className=" hover:underline">
-                    Distance Chart
-                  </a>
-                </li>
-                <li className="mb-4">
-                  <a href="#" className="hover:underline">
-                    Weather Update
-                  </a>
-                </li>
                 <li className="mb-4">
                   <a href="#" className="hover:underline">
                     Currency Converter
@@ -51,16 +41,7 @@ export default function Footer() {
                     Wellness and Spas
                   </a>
                 </li>
-                <li className="mb-4">
-                  <a href="#" className="hover:underline">
-                    Best Time to Visit
-                  </a>
-                </li>
-                <li className="mb-4">
-                  <a href="#" className="hover:underline">
-                    Indian Tourist Destinations
-                  </a>
-                </li>
+                
               </ul>
             </div>
             <div>
@@ -68,19 +49,9 @@ export default function Footer() {
                 CONTACT INFO
               </h2>
               <ul className="text-slate-800 dark:text-gray-400 font-medium">
+               
                 <li className="mb-4">
-                  <a href="#" className="hover:underline">
-                    <BiSolidMap /> 18-A, D.D.A.SCO Complex Defence Colony, New
-                    Delhi-24{" "}
-                  </a>
-                </li>
-                <li className="mb-4">
-                  <a href="#" className="hover:underline">
-                    <IoMdCall /> +91-11-23365358 , 23363607
-                  </a>
-                </li>
-                <li className="mb-4">
-                  <a href="#" className="hover:underline">
+                  <a href="#" className=" flex hover:underline items-center gap-2">
                     <AiOutlineMail />
                     yatrasafar@gmail.com
                   </a>

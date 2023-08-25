@@ -7,12 +7,12 @@ import HeroSection from "@/components/heroSection";
 
 export default function Home() {
   return (
-    <>
+    <div className="bg-color-w">
       <Navbar />
       <HeroSection />
       <About />
       <Card />
       <Footer />
-    </>
+    </div>
   );
 }

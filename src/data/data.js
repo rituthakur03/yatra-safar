@@ -13,7 +13,7 @@ const MostPopular = [
     }, 
 ]
 
-const Deals = [
+const Deals= [
     {
         id : "D1" , 
         img : "/images/RF.jpg" , 

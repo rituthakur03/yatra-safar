@@ -7,11 +7,13 @@ module.exports = {
   ],
   theme: {
     extend: {
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-conic':
-          'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-      },
+      colors : {
+
+        'color-p' : '#89687D' , 
+        'color-s' : '#FCD8CC' , 
+        'color-w' : '#FFF7EC' , 
+        'color-b' : '#A7E0E9' , 
+    }
     },
   },
   plugins: [],
