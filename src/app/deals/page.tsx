@@ -9,7 +9,7 @@ const page = () => {
   return (
     <>
     <Navbar />
-    <div className='flex m-auto flex-col p-2 md:p-5 bg-color-p md:min-h-screen '>
+    <div className='flex m-auto flex-col p-2 md:p-5 bg-color-p min-h-screen '>
     <h5 className="flex mb-2 text-4xl font-semibold tracking-tight text-color-s  m-auto">
             DEALS
           </h5>

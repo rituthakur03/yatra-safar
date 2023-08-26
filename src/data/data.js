@@ -31,7 +31,8 @@ const Deals= [
         place : " Dwarka , Sector-21" , 
         rating : 4.4 , 
         review : 2.8 , 
-        price : 5325 
+        price : 5325  , 
+        desc : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus enim, reprehenderit assumenda, cum magnam nobis consequuntur reiciendis pariatur ab officiis sint illo. Natus inventore cum ducimus quam nostrum porro architecto?"
     } , 
     {
         id : "d3" , 
@@ -40,7 +41,8 @@ const Deals= [
         place : "Karol bagh, New Delhi" , 
         rating : 2.9 , 
         review : 5 , 
-        price : 2657 
+        price : 2657  , 
+        desc : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus enim, reprehenderit assumenda, cum magnam nobis consequuntur reiciendis pariatur ab officiis sint illo. Natus inventore cum ducimus quam nostrum porro architecto?"
     } , 
     {
         id : "d4" , 
@@ -49,7 +51,8 @@ const Deals= [
         place : "Chuna Mandi , Paharganj" , 
         rating : 4.1 , 
         review : 2.04 , 
-        price : 1650 
+        price : 1650  , 
+        desc : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus enim, reprehenderit assumenda, cum magnam nobis consequuntur reiciendis pariatur ab officiis sint illo. Natus inventore cum ducimus quam nostrum porro architecto?"
     } , 
     {
         id : "d5" , 
@@ -58,7 +61,9 @@ const Deals= [
         place : "Nehru Place , New Delhi" , 
         rating : 4.3 , 
         review : 5.1 , 
-        price : 4450 
+        price : 4450 , 
+        desc : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus enim, reprehenderit assumenda, cum magnam nobis consequuntur reiciendis pariatur ab officiis sint illo. Natus inventore cum ducimus quam nostrum porro architecto?"
+
     } , 
     {
         id : "d6" , 
@@ -67,7 +72,8 @@ const Deals= [
         place : "Mayur Vihar Noida , new Delhi" , 
         rating : 4.6 , 
         review : 3.5 , 
-        price : 8560 
+        price : 8560  , 
+        desc : "Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus enim, reprehenderit assumenda, cum magnam nobis consequuntur reiciendis pariatur ab officiis sint illo. Natus inventore cum ducimus quam nostrum porro architecto?"
     } , 
 ]
 export {MostPopular , Deals} ; 
