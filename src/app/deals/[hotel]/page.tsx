@@ -13,7 +13,7 @@ const page :FC<pageProps> = ({params}) => {
  
   return (
     <> 
-    <div className='flex items-center justify-center flex-col bg-color-p min-h-screen rounded-lg '>
+    <div className='flex items-center justify-center flex-col bg-color-p md:min-h-screen rounded-lg '>
     <Link href={"/deals"}>
               <button
                 type="button"
