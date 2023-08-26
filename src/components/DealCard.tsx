@@ -1,65 +1,70 @@
 import React from 'react' 
 import Image from 'next/image'
-import Link from 'next/link' 
- import {  AiOutlineArrowRight } from 'react-icons/ai'
-import { BsArrowLeftRight } from 'react-icons/bs'
 import {LiaRupeeSignSolid} from 'react-icons/lia' ; 
+import { AiFillStar } from 'react-icons/ai';
+import {MdLocationPin} from 'react-icons/md'
+import Link from 'next/link';
 
 
 interface DealCardProps {
+  id : string ; 
   img: string;
-  date: string;
+  title: string;
   price: number;
-  currentLocation: string;
-  destination: string;
+  place: string;
+  rating: number;
+  review: number;
 }
 
 const DealCard: React.FC<DealCardProps> = ({
+  id , 
   img,
-  date,
+  title,
   price,
-  currentLocation,
-  destination,
+  place,
+  rating,
+  review,
 }) => {
   
   return ( 
    <>
+  
   <div className="w-[300px] rounded-md border bg-color-s">
           <Image
             src= {img}
             alt=""
-            className="h-[200px] w-full rounded-t-md object-cover"
-            width={100} 
-            height={100}
+            className="object-cover w-full rounded-t-lg h-1/2 md:h-auto  md:rounded-sm md:rounded-l-lg"
+            width={500} 
+            height={500}
           />
-          <div className="p-4">
+         
+          <div className="p-4 text-gray-600 gap-2 flex flex-col">
             <h1 className="inline-flex items-center text-lg font-semibold">
-            {currentLocation} <BsArrowLeftRight/> {destination}
+            {title}
             </h1>
-            <p className="mt-3 text-sm text-gray-600">
-            {date}
+            <p className=" text-sm text-gray-600 flex items-center">
+            <MdLocationPin/>{" "}{place}
             </p>
-            <div className="mt-4">
-              <span className="mb-2 mr-2 inline-block rounded-full bg-gray-100 px-3 py-1 text-[10px] font-semibold text-gray-900">
-                #Macbook
-              </span>
-              <span className="mb-2 mr-2 inline-block rounded-full bg-gray-100 px-3 py-1 text-[10px] font-semibold text-gray-900">
-                #Apple
-              </span>
-              <span className="mb-2 mr-2 inline-block rounded-full bg-gray-100 px-3 py-1 text-[10px] font-semibold text-gray-900">
-                #Laptop
-              </span>
-            </div>
-            <Link href={"/"}>     
-            <button
-              type="button"  
-              className="flex  items-center text-gray-900 bg-gradient-to-r from-teal-200 to-lime-200 hover:bg-gradient-to-l hover:from-teal-200 hover:to-lime-200 focus:ring-4 focus:outline-none focus:ring-lime-200 dark:focus:ring-teal-700 font-semibold rounded-lg text-lg px-5 py-2.5 text-center mr-2 mb-2"
-            >
-             <LiaRupeeSignSolid/>{price}<AiOutlineArrowRight/>
-            </button>
-               </Link>
+              <div className='flex items-center justify-between'>
+                <div className='flex items-center'>
+                  <LiaRupeeSignSolid/>{price}/night
+                </div>
+                <div className='flex items-center'>
+                 <AiFillStar className='text-yellow-600'/>{" "}{rating}({review}K{" "}review)
+                </div>
+              </div>
+              <Link href={`/deals/${id}`}>
+              <button
+                type="button"
+                className="text-gray-900 bg-gradient-to-r from-teal-200 to-lime-200 hover:bg-gradient-to-l hover:from-teal-200 hover:to-lime-200 focus:ring-4 focus:outline-none focus:ring-lime-200 dark:focus:ring-teal-700 font-medium rounded-lg text-sm px-5 py-2.5 text-center mr-2 mb-2"
+              >
+                Read More
+              </button>
+            </Link>
           </div>
+        
         </div>
+   
 
    </>
       )
