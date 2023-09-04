@@ -13,6 +13,8 @@ module.exports = {
         'color-s' : '#FCD8CC' , 
         'color-w' : '#FFF7EC' , 
         'color-b' : '#A7E0E9' , 
+        'color-btn' : '#3b2263b0' , 
+        'color-btn-hover' : '#360b5db0' , 
     }
     },
   },

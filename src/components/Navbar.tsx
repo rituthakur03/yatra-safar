@@ -62,7 +62,7 @@ const Navbar = () => {
             />
           </div>
           {isMenuOpen && (
-            <div className="absolute inset-x-0 top-0 z-50 origin-top-right transform p-2 transition lg:hidden bg-color-p">
+            <div className="absolute right-0  top-0 z-50 origin-top-right transform p-2 transition lg:hidden bg-color-p">
               <div className="divide-y-2 divide-gray-50 rounded-lg  shadow-lg ring-1 ring-black ring-opacity-5">
                 <div className="px-5 pb-6 pt-5">
                   <div className="flex items-center justify-between">
@@ -89,7 +89,7 @@ const Navbar = () => {
                         <a
                           key={item.name}
                           href={item.href}
-                          className="-m-3 flex items-center rounded-md p-3 text-lg font-semibold hover:bg-color-w"
+                          className="-m-3 flex items-center rounded-md p-3 text-lg font-semibold hover:bg-color-btn"
                         >
                           <span className="ml-3 text-base font-medium ">
                             {item.name}
@@ -101,7 +101,7 @@ const Navbar = () => {
                   <Link href={"/signup"}>
                     <button
                       type="button"
-                      className="text-gray-900 bg-gradient-to-r from-teal-200 to-lime-200 hover:bg-gradient-to-l hover:from-teal-200 hover:to-lime-200 focus:ring-4 focus:outline-none focus:ring-lime-200 dark:focus:ring-teal-700 font-medium rounded-lg text-sm px-5 py-2.5 text-center mr-2 mb-2"
+                      className="text-gray-900 bg-gradient-to-r from-teal-200 to-lime-200 hover:bg-gradient-to-l hover:from-teal-200 hover:to-lime-200 focus:ring-4 focus:outline-none focus:ring-lime-200 dark:focus:ring-teal-700 font-medium rounded-lg text-sm px-5 py-2.5 text-center mr-2 my-4"
                     >
                       SIGNUP/LOGIN
                     </button>
