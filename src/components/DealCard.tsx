@@ -28,7 +28,6 @@ const DealCard: React.FC<DealCardProps> = ({
   
   return ( 
    <>
-  
   <div className="w-[300px] rounded-md border bg-color-s">
           <Image
             src= {img}
@@ -64,9 +63,7 @@ const DealCard: React.FC<DealCardProps> = ({
           </div>
         
         </div>
-   
-
-   </>
+    </>
       )
     }
     

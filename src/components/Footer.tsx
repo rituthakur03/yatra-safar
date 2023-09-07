@@ -1,14 +1,12 @@
 "use client";
-import { BiSolidMap } from "react-icons/bi";
 import { AiOutlineMail } from "react-icons/ai";
-import { IoMdCall } from "react-icons/io";
 
 export default function Footer() {
   return (
     <>
-      <footer className="bg-color-p" >
+      <footer className="bg-color-p " >
         <div className="mx-auto w-full max-w-screen-xl">
-          <div className="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+          <div className="grid grid-cols-2 md:grid-cols-3  gap-8 p-4 justify-center items-baseline">
             <div>
               <h2 className="mb-6 text-sm font-semibold text-slate-900  dark:text-white">
                 QUICK LINKS
@@ -51,7 +49,7 @@ export default function Footer() {
               <ul className="text-slate-800 dark:text-gray-400 font-medium">
                
                 <li className="mb-4">
-                  <a href="#" className=" flex hover:underline items-center gap-2">
+                  <a href="#" className=" flex  hover:underline items-center gap-2 ">
                     <AiOutlineMail />
                     yatrasafar@gmail.com
                   </a>
@@ -60,8 +58,8 @@ export default function Footer() {
             </div>
            
           </div>
-         
-            <div className="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
+            <div className="line mx-4"/>
+            <div className="w-full mx-auto max-w-screen-xl p-4 flex items-center justify-center">
               <span className="text-sm text-slate-900 sm:text-center dark:text-gray-400">
                 CopyRight © 2023 . All Rights Reserved.
               </span>

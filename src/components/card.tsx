@@ -16,8 +16,8 @@ import { Autoplay, Pagination, Navigation } from 'swiper/modules';
 export default function Card() {
   return (
     <>
-  <div className='flex flex-col  p-3 mt-2'>
-  <h5 className="mb-2 text-2xl font-bold tracking-tight text-yellow-600 dark:text-white">
+  <div className='flex flex-col  p-3  bg-color-p'>
+  <h5 className=" flex m-auto mb-2 text-3xl p-2 font-bold tracking-tight  dark:text-white">
            MOST POPULAR PLACES
           </h5>
     
