@@ -17,3 +17,13 @@ body{
     background-color: rgb(167 164 169);
    
 }
+
+.boxRating{
+  border: 2px solid rgb(163, 160, 160);
+    color: antiquewhite;
+    box-shadow: 1px 1px 8px rgb(163, 160, 160);
+    border-radius: 6px; 
+    padding: 1rem;
+}
+
+
