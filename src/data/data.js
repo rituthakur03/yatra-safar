@@ -11,6 +11,18 @@ const MostPopular = [
         id : "M3" , 
      img : "/images/HT.jpg"
     }, 
+    {
+        id : "M4" , 
+     img : "/images/IG.jpg"
+    }, 
+    {
+        id : "M5" , 
+     img : "/images/JM.jpg"
+    }, 
+    {
+        id : "M6" , 
+     img : "/images/LG.jpg"
+    }, 
 ]
 
 const Deals= [
